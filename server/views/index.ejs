@@ -1,0 +1,17 @@
+<section class="hero">
+  <h1>Laatste nieuws</h1>
+  <p>Blijf op de hoogte van het laatste nieuws.</p>
+</section>
+
+<section class="articles">
+  <% articles.forEach(function(article) { %>
+    <article class="card">
+      <div class="card-body">
+        <span class="date"><%= article.date %></span>
+        <h2><a href="/<%= article.slug %>"><%= article.title %></a></h2>
+        <p><%= article.content.substring(0, 120) %>...</p>
+        <a href="/<%= article.slug %>" class="btn">Lees meer →</a>
+      </div>
+    </article>
+  <% }); %>
+</section>
